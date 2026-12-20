@@ -25,7 +25,7 @@ paper's text. 78 cells agree within a factor of 2. No run diverged.
 | all | U-Net | 84 | 4 | 32 | 48 | 25 | 0.79 | 1.2 | 1.5 | 47 of 84 |
 
 "Ours lower" and "ours higher" count the cells outside the range. "Ours / published" is a geometric mean over tasks; it leaves
-out two published cells that are probably copy errors (below).
+out two published cells that repeat another printed value digit for digit (below).
 
 - **FNO comes out better than published** in 67 of its 84 cells. Its MSE and MAE are mostly within a factor of 2; its NMSE is
   often much lower.
@@ -80,8 +80,8 @@ once; a run whose worker died is free again and continues from its last saved ep
 
 ## The paper's numbers
 
-- Table 12, U-Net, cavity PROP: the printed MSE equals the Identity row's, digit for digit. Probably a copy error.
-- Table 12, U-Net, cavity BC: the printed MAE equals the same cell's NMSE, digit for digit. Probably a copy error.
+- Table 12, U-Net, cavity PROP: the printed MSE equals the Identity row's, digit for digit.
+- Table 12, U-Net, cavity BC: the printed MAE equals the same cell's NMSE, digit for digit.
 - Table 14, U-Net: the MSE is within 4% of the Identity row's in all seven columns, and the MAE is higher than Identity's.
 - Section 5 leaves FNO's dam result out of the one-step chart "because the error is too large"; Table 14 prints FNO's dam
   errors as the smallest of all models in 20 of 21 cells. The other one, NMSE on P+B (0.0071788), is the largest in its

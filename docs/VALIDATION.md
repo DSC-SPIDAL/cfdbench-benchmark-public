@@ -28,13 +28,13 @@ The rule and the code were fixed before any result was seen.
 ## 3. The disagreements
 
 - **Size**: 78 cells within a factor of 2, 140 within a factor of 10. 104 of the 168 are lower here than published.
-- **Largest**: U-Net's cavity BC MAE (653, a probable copy error); then the tube's BC NMSE (FNO 1/117, U-Net 1/94), FNO's
+- **Largest**: U-Net's cavity BC MAE (653; the printed MAE equals the same cell's NMSE digit for digit); then the tube's BC NMSE (FNO 1/117, U-Net 1/94), FNO's
   dam P+B NMSE (1/85) and U-Net's cylinder MSE (55 times higher here with all three subsets).
 - **NMSE disagrees more than MSE** for FNO: on the tube the ratios are 0.094 (NMSE) and 0.56 (MSE). NMSE weighs slow cases
   heavily, MSE fast ones.
 - **U-Net on the cylinder** is worse here in six of the seven tasks, by 2 to 55 times. Only the PROP task is better
   (0.16 in MSE).
-- **U-Net on the cavity** is worse here in 19 of 21 cells: by a factor of 1.3 to 4.7, the probable copy error aside.
+- **U-Net on the cavity** is worse here in 19 of 21 cells: by a factor of 1.3 to 4.7, the cell whose printed MAE equals its NMSE aside.
 
 ## 4. Would a longer training help?
 
