@@ -1,0 +1,12 @@
+runs/
+runs_search/
+runs_search.err
+claims/
+failed/
+stop/
+results/
+cfdbench_data/
+.venv/
+*.egg-info/
+__pycache__/
+*.pt

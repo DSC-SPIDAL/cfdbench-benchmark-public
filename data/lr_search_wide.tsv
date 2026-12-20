@@ -1,0 +1,2 @@
+model	lr	best_dev_nmse_seed100	best_dev_nmse_seed101	mean	best_epoch_seed100	best_epoch_seed101	note
+fno	0.03	1.349791e-04	2.627522e-04	1.988657e-04	92	98	one step above the grid, run because 0.01 was its top; worse than 0.01, which was kept

@@ -1,0 +1,16 @@
+{
+ "epochs": 100,
+ "batch": 32,
+ "lr_decay": 0.9,
+ "lr_decay_every": 20,
+ "models": {
+  "fno": {
+   "lr": 0.01,
+   "inputs": "uvm5d"
+  },
+  "unet": {
+   "lr": 0.0003,
+   "inputs": "uvm5"
+  }
+ }
+}

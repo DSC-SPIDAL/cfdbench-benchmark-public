@@ -1,0 +1,26 @@
+cfdbench-benchmark: FNO and U-Net retrained on CFDBench
+=======================================================
+
+What this repository takes from CFDBench, under which licence.
+
+1. The paper (CC BY 4.0)
+   Yining Luo, Yingfa Chen and Zhen Zhang. CFDBench: A Large-Scale Benchmark for Machine Learning
+   Methods in Fluid Dynamics. arXiv:2310.05963, 2023 (v2 read).
+   data/published.tsv holds the FNO and U-Net values of its Tables 12-15, as printed; scripts/
+   make_runs.py holds the same values. tests/identity_reference.json is our own computation.
+
+2. The data (Apache-2.0, not redistributed here)
+   huggingface.co/datasets/chen-yingfa/CFDBench at revision
+   09d3f237f53a3da8704236b43d7bb89cb1edd7d3, whose card states "license: apache-2.0".
+   scripts/fetch_data.py downloads it; data/files.tsv lists each file's sha256.
+
+3. CFDBench's code: nothing copied
+   github.com/luo-yining/CFDBench carries no licence. None of its code is copied or adapted here.
+   CLEANROOM.md says what was read to write this repository.
+
+4. The FNO layer follows the description in
+   Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, Burigede Liu, Kaushik Bhattacharya, Andrew
+   Stuart and Anima Anandkumar. Fourier Neural Operator for Parametric Partial Differential
+   Equations. arXiv:2010.08895. No code of theirs is copied.
+
+This repository is not affiliated with CFDBench or its authors.

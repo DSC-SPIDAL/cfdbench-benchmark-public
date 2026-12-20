@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, cite CFDBench, whose tasks, data and published results it is built on."
+title: "cfdbench-benchmark: FNO and U-Net retrained on CFDBench's 28 one-step tasks"
+type: software
+license: MIT
+repository-code: "https://github.com/DSC-SPIDAL/cfdbench-benchmark-public"
+authors:
+  - name: "The cfdbench-benchmark authors"
+references:
+  - type: article
+    title: "CFDBench: A Large-Scale Benchmark for Machine Learning Methods in Fluid Dynamics"
+    authors:
+      - family-names: Luo
+        given-names: Yining
+      - family-names: Chen
+        given-names: Yingfa
+      - family-names: Zhang
+        given-names: Zhen
+    year: 2023
+    url: "https://arxiv.org/abs/2310.05963"
